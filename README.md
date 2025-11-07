@@ -23,9 +23,7 @@ I specialize in real-time applications using **Firebase (Auth, Firestore, Functi
 ---
 
 ### 📫 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://linkedin.com/in/your-profile)
-[![Twitter](https://img.shields.io/badge/Twitter-black?style=flat&logo=x)](https://x.com/your-handle)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=flat&logo=github)](https://your-portfolio-link)
+[![Twitter](https://img.shields.io/badge/Twitter-black?style=flat&logo=x)]([https://x.com/your-handle](https://x.com/iamvivvekk?t=yA2Pk8fEbQCjiiEteKLSHw&s=09))
 
 ---
 ⭐️ _“Code. Learn. Build. Repeat.”_
